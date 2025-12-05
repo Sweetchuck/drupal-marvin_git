@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace Drupal\Tests\marvin_git\Unit;
 
 use Drupal\marvin\Utils as MarvinUtils;
-use Drupal\Tests\marvin_git\Helper\DummyOutput;
-use Drupal\Tests\marvin_git\Helper\TaskBuilder;
+use Drupal\Tests\marvin_git\Traits\DummyOutput;
+use Drupal\Tests\marvin_git\Traits\TaskBuilder;
 use Drush\Config\DrushConfig;
 use Drush\Drush;
 use League\Container\Container as LeagueContainer;

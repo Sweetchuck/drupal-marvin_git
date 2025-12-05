@@ -65,7 +65,7 @@ class GitCommitMsgValidatorTaskTest extends TaskTestBase {
       static::assertSame($expected['exitCode'], $result->getExitCode());
     }
 
-    /** @var \Drupal\Tests\marvin_git\Helper\DummyOutput $stdOutput */
+    /** @var \Drupal\Tests\marvin_git\Traits\DummyOutput $stdOutput */
     $stdOutput = $this->container->get('output');
     if (array_key_exists('stdOutput', $expected)) {
       static::assertSame(
